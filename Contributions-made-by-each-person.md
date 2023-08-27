@@ -5,7 +5,7 @@ For this assignment, the initial release of TimeWeaver was broken down into a se
 
 | Contributor   | Tasks |
 |---------------|-------|
-| Samuel Cordner|  Project documentation(Code of conduct, README) <br>  Integrating functions made by  other members<br> Demo slides |
+| Samuel Cordner|  Project documentation(Code of conduct, README) <br>  Integrating functions made by  other members <br> Demo slides |
 | Alex Hope     | Ability to add custom events not included in iCal links <br> JSON Converter <br> project documentation(Issues) |
 | Vishva Dave   | Display inputted UoA Timetable <br> Project documentation(Contributor Guidelines)  |
 Sukhleen Kaur|Ability to Receive and Parse iCalendar files <br> Project documentation (README,wiki)|
