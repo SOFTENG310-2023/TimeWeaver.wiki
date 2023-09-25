@@ -12,5 +12,14 @@ Sukhleen Kaur|Ability to Receive and Parse iCalendar files <br> Project document
 Luca Eastwood|Implement a GUI to display timetables <br> Project structure set-up <br> Driver function <br> Project documentation (License)|
 Kenny Lam|Ability to combine calendars into a single calendar that represents availability of users <br> Project documentation (bug report templates)|
 
+# A2
 
+For the sequent assignment, the functionalities required were broken down into a series of high-level tasks documented as [issues](https://github.com/SOFTENG310-2023/TimeWeaver/issues), with each team member being assigned to tasks fit for their specialization.
 
+| Contributor   | Tasks |
+|---------------|-------|
+| Jason Perng   | Project documentation (Wiki updates) <br> Front-end aspects of multiple groups functionality <br> Introducing some static elements |
+| Raymond Luo   | Fixing SonarCloud related issues <br> Back-end aspects of multiple groups functionality |
+| Tony Lu       | Back-end aspects of the user authentication and database management |
+| Samuel Yoo    | Implementing the calender filter search |
+| Dana Seong    | Front-end aspects of the user account system |
