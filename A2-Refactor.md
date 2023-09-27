@@ -38,12 +38,12 @@ The last key refactor we made was to erase the code smells present from the prev
 
 - **"Refactor this function to reduce its Cognitive Complexity from 18 to the 15 allowed."**
 
-This was the hardest one to refactor, since it was with the fundamental structure of the code, regarding nested loops. It was able to be resolved by simplifying the for loops, adding appropriate variables, and removing some unnecessary conditions.
+This was the hardest one to refactor, since it was with the fundamental structure of the code, regarding nested loops. It affects the maintainability of the code, by adding unnecessary complexity to the code. It was able to be resolved by simplifying the for loops, adding appropriate variables, and removing some unnecessary conditions.
 
 - **"'If' statement should not be the only statement in 'else' block"**
 
-This was able to be fixed by removing the nested loop
+This was able to be fixed by removing the nested loop. Again, this adds unnecessary complexity to the code, affecting the maintainability of the code.
 
 - **"Refactor this redundant 'await' on a non-promise."**
 
-This was able to be fixed by removing the await statement
+This was able to be fixed by removing the await statement. It affects maintainability of the code. 
