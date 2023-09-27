@@ -36,6 +36,14 @@ Another key refactor we made was converting the overused variables with many fie
 ## Refactoring of code smells
 The last key refactor we made was to erase the code smells present from the previous release iteration as well as any generated code smells from our development during assignment 2 which was not refactored during the development process. This refactoring was necessary to improve the quality of the codebase as well as increasing readability for the developers. These code smells were identified through the usage of the SonarCloud analysis and fixed with the help of the SonarLint extension used in the IDE. The most significant code smells fixed were:
 
-- "Refactor this function to reduce its Cognitive Complexity from 18 to the 15 allowed." - This was the hardest one to refactor, since it was with the fundamental structure of the code, regarding nested loops. It was able to be resolved by simplifying the for loops, adding appropriate variables, and removing some unnecessary conditions.
-- "'If' statement should not be the only statement in 'else' block" - This was able to be fixed by removing the nested loop
-- "Refactor this redundant 'await' on a non-promise." - This was able to be fixed by removing the await statement
+- **"Refactor this function to reduce its Cognitive Complexity from 18 to the 15 allowed."**
+
+This was the hardest one to refactor, since it was with the fundamental structure of the code, regarding nested loops. It was able to be resolved by simplifying the for loops, adding appropriate variables, and removing some unnecessary conditions.
+
+- **"'If' statement should not be the only statement in 'else' block"**
+
+This was able to be fixed by removing the nested loop
+
+- **"Refactor this redundant 'await' on a non-promise."**
+
+This was able to be fixed by removing the await statement
