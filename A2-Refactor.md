@@ -32,7 +32,9 @@ This directory already existed and serves its purpose by storing test cases for 
 This is the only JavaScript file not stored in any sub-directories of the src directory. Every function created from the other scripts are called to this file and an asset JavaScript file is built.
 
 ## Refactoring variables to schemas and stores
-Another key refactor we made was converting the overused variables with many fields into model schemas and then import these schemas into the model stores to act as instances which are then imported into the script's functions which requires them. This refactoring was completed for ease of access and readability when working with variables which stores the data resulting from user interactions. Eventually, these data stores would be used to act as a container for the data retrieved from an external database to be populated on the web page. The schemas and stores we created were:
+Another key refactor we made was converting the overused variables with many fields into model schemas and then import these schemas into the model stores to act as instances which are then imported into the script's functions which requires them. This refactoring was completed for ease of access and readability when working with variables which stores the data resulting from user interactions. 
+
+Isolating the application state from the UI logic helps to reduce coupling. Eventually, these data stores would be used to act as a container for the data retrieved from an external database to be populated on the web page. The schemas and stores we created were:
 
 ***Schemas***
 - **calendarCellSchema**
