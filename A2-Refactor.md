@@ -39,7 +39,7 @@ Another key refactor we made was converting the overused variables with many fie
 - **calendarSchema**
 - **groupSchema**
 
-**Stores**
+***Stores***
 - **CalendarStore**
 
 Stores both group and calendar data as they are interdependent
