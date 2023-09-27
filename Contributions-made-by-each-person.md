@@ -20,6 +20,6 @@ For the sequent assignment, the functionalities required were broken down into a
 |---------------|-------|
 | Jason Perng   | Project documentation (Wiki updates) <br> Front-end aspects of multiple groups functionality <br> Introducing some static elements |
 | Raymond Luo   | Fixing SonarCloud related issues <br> Back-end aspects of multiple groups functionality |
-| Tony Lu       | Back-end aspects of the user authentication and database management |
+| Tony Lu       | Back-end aspects of the user authentication and database management <br> Quality of life Changes |
 | Samuel Yoo    | Implementing the calender filter search |
 | Dana Seong    | Front-end aspects of the user account system |
