@@ -3,17 +3,27 @@ For this assignment, we refactored sections of the existing codebase to enhance 
 ## Refactoring Directories
 We segregated our JavaScript files in the src directory into categorised directories from the initial bunch of unorganised JavaScript files located in a single directory. This refactoring was completed to ensure ease of comprehension and readability upon initial contact with the codebase and also allows ease of development by having the scripts sorted and having a standard software structure. The categorised directories we decided upon are:
 
-- *constants*
+- **constants**
+
 This directory was added to facilitate and store the constants used throughout the scripts in a singular location for ease of access and modification.
-- *helpers*
+
+- **helpers**
+
 This directory was added to store all helper functions for ease of access.
-- *models*
+- **models**
+
 This directory was added to store all model classes created from the existing variables storing information.
-- *views*
+
+- **views**
+
 This directory was added to store the management functions of large visual components present in our web app.
-- *tests*
+
+- **tests**
+
 This directory already existed and serves its purpose by storing test cases for helper functions.
-- *main.js*
+
+- **main.js**
+
 This is the only JavaScript file not stored in any sub-directories of the src directory. Every function created from the other scripts are called to this file and an asset JavaScript file is built.
 
 ## Refactoring variables to models
