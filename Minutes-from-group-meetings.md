@@ -19,3 +19,10 @@
 # Meeting 4 (2pm 24/08/23)
 * Work on assigned tasks
 * Demo slides created
+
+# Meeting 5 (4pm ??/09/23)
+* Discuss project specifications
+* Allocate tasks
+
+# Meeting 6 (2pm 27/09/23)
+* Finalising assignment 2 release
