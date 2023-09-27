@@ -20,7 +20,7 @@
 * Work on assigned tasks
 * Demo slides created
 
-# Meeting 5 (4pm ??/09/23)
+# Meeting 5 (3pm 14/09/23)
 * Discuss project specifications
 * Allocate tasks
 
