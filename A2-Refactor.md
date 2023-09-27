@@ -37,14 +37,13 @@ Another key refactor we made was converting the overused variables with many fie
 Isolating the application state from the UI logic helps to reduce coupling. Eventually, these data stores would be used to act as a container for the data retrieved from an external database to be populated on the web page. The schemas and stores we created were:
 
 ***Schemas***
-- **calendarCellSchema**
-- **calendarSchema**
-- **groupSchema**
+- **`calendarCellSchema`**
+- **`calendarSchema`**
+- **`groupSchema`**
 
 ***Stores***
-- **CalendarStore**
-
-Stores both group and calendar data as they are interdependent
+- **`CalendarStore`**
+  - Stores both group and calendar data as they are interdependent
 
 ## Refactoring of code smells
 The last key refactor we made was to erase the code smells present from the previous release iteration as well as any generated code smells from our development during assignment 2 which was not refactored during the development process. This refactoring was necessary to improve the quality of the codebase as well as increasing readability for the developers. These code smells were identified through the usage of the SonarCloud analysis and fixed with the help of the SonarLint extension used in the IDE. The most significant code smells fixed were:
