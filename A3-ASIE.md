@@ -12,7 +12,7 @@ This enhancement will allow the users in a group to schedule group meetings dire
 
 ![image](https://github.com/SOFTENG310-2023/TimeWeaver/assets/100258708/43f962ca-1d98-4d94-a53d-c8d1b67ae358)
 
-- The following image illustrates how a notification will be sent out to each user in the group for the scheduled group meeting. (Our implementation would be via email instead as our project is a web-based software)
+- The following image illustrates how a notification will be sent out to each user in the group for the scheduled group meeting (Our implementation would be via email instead as our project is a web-based software).
 
 ![notification](https://github.com/SOFTENG310-2023/TimeWeaver/assets/100258708/8d1cc098-f408-43f3-b036-95351589d91a)
 
@@ -35,6 +35,16 @@ We found this enhancement most suitable for our project as we see this functiona
 As stated above, this enhancement was inspired by the software [TimeTree](https://timetreeapp.com/intl/en/) who produced a similar product in the same market field as our project.
 
 ## Enhancement Description
+
+This enhancement will allow the user the option to add, edit and view titles and descriptions for their calendar events for both unavailability and group meeting time slots. These additional information will be persisted alongside the calendar's selected time slots themselves and will be able to be viewed by every user inside the group by going through each independent calendar as well as the combined calendar. The titles will be able to be viewed from the main interface on the selected time slots themselves while the descriptions and other chosen information can be viewed on a modal which appears by clicking the selected time slot.
+
+- The following image illustrates the additional information present for a particular time slot featuring a group meeting on TimeTree (Our implementation would most likely be in the form of a modal instead to keep our component styles consistent).
+
+![image](https://github.com/SOFTENG310-2023/TimeWeaver/assets/100258708/da976d7c-d0d5-404b-84f2-846526f75536)
+
+- The following image illustrates the displayed title of both the unavailability time slots and the group meeting time slots on TimeTree.
+
+![image](https://github.com/SOFTENG310-2023/TimeWeaver/assets/100258708/b066f7d8-1f9a-42a4-b42d-c42972955224)
 
 ## User Feedback
 
