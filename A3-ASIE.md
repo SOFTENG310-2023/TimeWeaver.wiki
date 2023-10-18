@@ -2,7 +2,28 @@ For this assignment, we created two enhancement we think would be suitable for o
 
 ## Scheduling Group Meetings
 
+As stated above, this enhancement was inspired by the software [TimeTree](https://timetreeapp.com/intl/en/) who produced a similar product in the same market field as our project.
 
+### Enhancement Description
+
+This enhancement will allow the users in a group to schedule group meetings directly on any calendar of the group and this scheduled meeting will be reflected on any calendars including the combined calendar of the group. This scheduled meeting will also be persisted with the group and also to every user in the group to allow for the scheduled meetings to appear as a list of events in the profile page of the users. At a set time prior to the group meeting, a notification can be sent out to all users via email that the meeting is about to commence.
+
+- The following image illustrates how a scheduled meeting would differ in visuals compared to the regular unavailable time slots on the TimeTree software.
+![image](https://github.com/SOFTENG310-2023/TimeWeaver/assets/100258708/43f962ca-1d98-4d94-a53d-c8d1b67ae358)
+
+- The following image illustrates how a notification will be sent out to each user in the group for the scheduled group meeting. (Our implementation would be via email instead as our project is a web-based software)
+![notification](https://github.com/SOFTENG310-2023/TimeWeaver/assets/100258708/8d1cc098-f408-43f3-b036-95351589d91a)
+
+### User Feedback
+
+### Project Suitability
 
 ## Additional Information for Scheduled Slots
 
+As stated above, this enhancement was inspired by the software [TimeTree](https://timetreeapp.com/intl/en/) who produced a similar product in the same market field as our project.
+
+### Enhancement Description
+
+### User Feedback
+
+### Project Suitability
