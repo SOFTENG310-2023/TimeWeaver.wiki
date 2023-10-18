@@ -18,7 +18,17 @@ This enhancement will allow the users in a group to schedule group meetings dire
 
 ### User Feedback
 
+- This user feedback review relates to how notifications work for the software. It can be seen that the user is full of praises for the functionality to add new events for entire groups while suggesting improvements to the notification aspect of the enhancement (Google Play Store does not provide the functionality to link directly to the [user review](https://play.google.com/store/apps/details?id=works.jubilee.timetree&hl=en&gl=US&pli=1)).
+
+![image](https://github.com/SOFTENG310-2023/TimeWeaver/assets/100258708/79c96e40-8e3f-494f-a98b-7e15d0713d00)
+
+- Another review highlighting how great the event scheduling functionality is on the group calendar in the software for office work-related and family usage (Google Play Store does not provide the functionality to link directly to the [user review](https://play.google.com/store/apps/details?id=works.jubilee.timetree&hl=en&gl=US&pli=1)).
+
+![image](https://github.com/SOFTENG310-2023/TimeWeaver/assets/100258708/d74bbe12-cd26-41e7-8279-0126c36d415a)
+
 ### Project Suitability
+
+
 
 ## Additional Information for Scheduled Slots
 
