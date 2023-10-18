@@ -1,10 +1,10 @@
 For this assignment, we created two enhancement we think would be suitable for our project and have a good impact to our users by taking inspiration from existing software. As the target of our inspiration, we chose the mobile app 'TimeTree - Shared Calendar' who also have their own [website](https://timetreeapp.com/intl/en/) as they have developed a similar software to our project and supports both mobile and web platforms. Another reason for this inspiration is due to their massive customer base which indicates the success of their app's functionalities and also allows us to draw a lot of feedback from their users.
 
-## Scheduling Group Meetings
+# Scheduling Group Meetings
 
 As stated above, this enhancement was inspired by the software [TimeTree](https://timetreeapp.com/intl/en/) who produced a similar product in the same market field as our project.
 
-### Enhancement Description
+## Enhancement Description
 
 This enhancement will allow the users in a group to schedule group meetings directly on any calendar of the group and this scheduled meeting will be reflected on any calendars including the combined calendar of the group. This scheduled meeting will also be persisted with the group and also to every user in the group to allow for the scheduled meetings to appear as a list of events in the profile page of the users. At a set time prior to the group meeting, a notification can be sent out to all users via email that the meeting is about to commence.
 
@@ -16,7 +16,7 @@ This enhancement will allow the users in a group to schedule group meetings dire
 
 ![notification](https://github.com/SOFTENG310-2023/TimeWeaver/assets/100258708/8d1cc098-f408-43f3-b036-95351589d91a)
 
-### User Feedback
+## User Feedback
 
 - This user feedback review relates to how notifications work for the software. It can be seen that the user is full of praises for the functionality to add new events for entire groups while suggesting improvements to the notification aspect of the enhancement (Google Play Store does not provide the functionality to link directly to the [user review](https://play.google.com/store/apps/details?id=works.jubilee.timetree&hl=en&gl=US&pli=1)).
 
@@ -26,16 +26,16 @@ This enhancement will allow the users in a group to schedule group meetings dire
 
 ![image](https://github.com/SOFTENG310-2023/TimeWeaver/assets/100258708/d74bbe12-cd26-41e7-8279-0126c36d415a)
 
-### Project Suitability
+## Project Suitability
 
 
 
-## Additional Information for Scheduled Slots
+# Additional Information for Scheduled Slots
 
 As stated above, this enhancement was inspired by the software [TimeTree](https://timetreeapp.com/intl/en/) who produced a similar product in the same market field as our project.
 
-### Enhancement Description
+## Enhancement Description
 
-### User Feedback
+## User Feedback
 
-### Project Suitability
+## Project Suitability
