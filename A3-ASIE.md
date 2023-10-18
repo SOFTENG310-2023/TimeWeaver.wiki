@@ -28,7 +28,7 @@ This enhancement will allow the users in a group to schedule group meetings dire
 
 ## Project Suitability
 
-
+We found this enhancement most suitable for our project as we see this functionality as the next step in satsifying our users who endorse in our product. Since our product currently allows users the ability to find time slots where everyone in a group is available, it is vital to provide the functionality to schedule an event directly in our product to prevent our users from having to find an external solution to this problem resulting in a loss of product utilization time. As seen by the feedback obtained from the user reviews present on Google Play Store for TimeTree, the addition of this functionality is favorable from the perspective of the users. This enhancement is one of the core functionalities of TimeTree and transforming this functionality into an enhancement for our project will improve the quality and completeness of our product.
 
 # Additional Information for Scheduled Slots
 
