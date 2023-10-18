@@ -48,4 +48,14 @@ This enhancement will allow the user the option to add, edit and view titles and
 
 ## User Feedback
 
+- This user review highlights their great experience on the utilization of TimeTree's provided additional information parameters for the calendar events (Google Play Store does not provide the functionality to link directly to the [user review](https://play.google.com/store/apps/details?id=works.jubilee.timetree&hl=en&gl=US&pli=1)).
+
+![image](https://github.com/SOFTENG310-2023/TimeWeaver/assets/100258708/09414800-c167-4217-8aa6-ef881b958198)
+
+- Another review indicating how great their experience was when using TimeTree as their calendar and also recommending the product to other users on google play store. It can be seen that particular praise was given to the variety of customizations available for the calendar events which really highlighted their experience (Google Play Store does not provide the functionality to link directly to the [user review](https://play.google.com/store/apps/details?id=works.jubilee.timetree&hl=en&gl=US&pli=1)).
+
+![image](https://github.com/SOFTENG310-2023/TimeWeaver/assets/100258708/97df1bc5-8c43-4aa2-8604-169fc5d017e0)
+
 ## Project Suitability
+
+We found this enhancement to be a necessary addition to the project as it would be difficult for users to be attracted to our product if our product lacked the ability to record the reason behind why a particular time slot was selected. This enhancement will also make it easier for users to communicate their intentions through the additional information the users could provide to other users in the group. As seen by the reviews on Google Play Store for TimeTree, a major reason why users were satisfied with TimeTree and stayed a loyal customer was due to the customizability of the calendar events which allows the user to have full control of the interface. We believe these customizable information of events is a one of the core functionalities of TimeTree and one of the reasons behind the success of the software.
