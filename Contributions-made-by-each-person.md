@@ -31,7 +31,7 @@ For the final assignment, the functionalities required were broken down into a s
 | Contributor   | Tasks |
 |---------------|-------|
 | Jason Perng   | API Methods <br> ASIE |
-| Raymond Luo   | Supabase Setup <br> API Initializations |
+| Raymond Luo   | Supabase Setup <br> API Initializations <br> Documentation Updates |
 | Tony Lu       | Generating Shareable Link <br> Adding Authentication to API |
 | Samuel Yoo    | Creating Test Cases |
 | Dana Seong    | Login/Signup/Account Pages <br> Authentication |
