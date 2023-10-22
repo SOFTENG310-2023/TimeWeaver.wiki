@@ -23,3 +23,15 @@ For the sequent assignment, the functionalities required were broken down into a
 | Tony Lu       | Back-end aspects of the user authentication and database management <br> Quality of life Changes |
 | Samuel Yoo    | Implementing the calender filter search <br> Quality of life Changes |
 | Dana Seong    | Front-end aspects of the user account system |
+
+# A3
+
+For the final assignment, the functionalities required were broken down into a series of high-level tasks documented as [issues](https://github.com/SOFTENG310-2023/TimeWeaver/issues), with each team member choosing what tasks they wish to complete.
+
+| Contributor   | Tasks |
+|---------------|-------|
+| Jason Perng   | API Methods | ASIE |
+| Raymond Luo   | Supabase Setup | API Initializations |
+| Tony Lu       | Generating Shareable Link | Adding Authentication to API |
+| Samuel Yoo    | Creating Test Cases |
+| Dana Seong    | Login/Signup/Account Pages | Authentication |
